@@ -19,7 +19,7 @@ Bajá el APK desde la sección **Releases** e instalalo en un celular Android
 con **Proyectos → Importar proyecto (.aia)**.
 
 ## Autores
-Santiago Ochoa, Lautaro Espinillo y Thomas Dimare. Proyecto escolar, muestra anual 2026.
+Santiago Ochoa, Lautaro Espinillo y Thomas Dimare.
 
 ## Créditos
 Pictogramas: Sergio Palao, ARASAAC (https://arasaac.org), licencia CC BY-NC-SA.
